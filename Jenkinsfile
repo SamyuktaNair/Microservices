@@ -2,6 +2,7 @@ pipeline {
     agent any
 
     environment {
+        PATH = "/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-login') 
         USER_SERVICE = "user-service"
         ORDER_SERVICE = "order-service"
